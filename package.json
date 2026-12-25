@@ -1,0 +1,1 @@
+{"name":"sinaq-aurora","version":"1.0.0","private":true,"type":"module","dependencies":{"@netlify/blobs":"11.1.15"},"scripts":{"build":"node --check public/app.js && node --check public/journal.js"}}
